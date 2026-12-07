@@ -1,5 +1,13 @@
 Personal website homepage.
 
+Frontend development requires Node.js 24 or newer. Run `nvm use` from the
+repository root, then `cd static` and `npm ci`. Use `npm test` to run the tests,
+`npm run build` for a production build, and `npm run local` for the development
+server.
+
+The npm overrides for `glob` and `minimatch` keep Jest's transitive dependencies
+on patched releases until its dependency ranges include those versions.
+
 - 2015 Originally a J2EE application hosted on google app engine.
 
 - 2016 Converted to AWS elasticbeanstalk (basically lift and shift)
